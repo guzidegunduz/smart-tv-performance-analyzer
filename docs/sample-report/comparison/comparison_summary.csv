@@ -1,0 +1,6 @@
+phase,baseline_sample_count,baseline_average_ram_mb,baseline_maximum_ram_mb,baseline_minimum_available_mb,baseline_average_load_1m,baseline_maximum_load_1m,current_sample_count,current_average_ram_mb,current_maximum_ram_mb,current_minimum_available_mb,current_average_load_1m,current_maximum_load_1m,average_ram_difference_mb,maximum_ram_difference_mb,available_memory_difference_mb,average_load_difference,average_ram_difference_percent
+after_video,12,722.83,741.64,1151.22,2.18,2.8,12,717.76,735.11,1153.83,2.14,2.41,-5.07,-6.53,2.61,-0.04,-0.7
+browser,12,861.16,880.95,1010.45,3.12,3.71,12,859.02,877.98,1013.08,3.32,3.56,-2.14,-2.97,2.63,0.2,-0.25
+home_screen,12,706.75,724.12,1166.69,2.43,3.1,12,704.52,718.57,1165.78,2.41,2.84,-2.23,-5.55,-0.91,-0.02,-0.32
+idle,16,611.89,627.12,1264.59,1.21,1.55,16,609.57,637.35,1254.04,1.25,1.74,-2.32,10.23,-10.55,0.04,-0.38
+video_playback,36,1010.01,1036.89,855.33,4.65,5.29,36,1055.55,1079.97,805.03,4.55,5.14,45.54,43.08,-50.3,-0.1,4.51

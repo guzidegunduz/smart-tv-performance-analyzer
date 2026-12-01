@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Gerçek test çıktıları repoya girmez
+data/runs/
+data/raw/
+data/processed/
+reports/
+.gui_status/

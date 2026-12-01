@@ -1,0 +1,5 @@
+Video oynatma sırasında ortalama RAM değişimi: +303.26 MB
+Video kapatıldıktan sonra geri kazanılan RAM: 287.18 MB
+Video sonrası başlangıç seviyesine göre fark: +16.08 MB
+Tahmini bellek geri kazanım oranı: 94.70%
+Sonuç: Bellek kullanımı tolerans aralığında başlangıç seviyesine dönmüştür.

@@ -1,0 +1,7 @@
+Referans test: Build 1.0
+Karşılaştırılan test: Build 1.1
+En yüksek ortalama RAM artışı: video_playback (+45.54 MB)
+En yüksek ortalama RAM azalışı: after_video (-5.07 MB)
+Video oynatma ortalama RAM farkı: +45.54 MB (+4.51%)
+Video sonrası ortalama RAM farkı: -5.07 MB
+Sonuç: Testler arasında senaryo bazında incelenmesi gereken RAM farklılıkları bulundu.

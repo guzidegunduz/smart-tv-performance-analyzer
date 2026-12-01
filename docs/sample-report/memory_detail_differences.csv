@@ -1,0 +1,8 @@
+metric,value
+available_memory_drop_mb,280.0
+memory_recovered_mb,260.0
+remaining_difference_mb,-20.0
+recovery_ratio_percent,92.86
+free_memory_drop_mb,270.0
+anon_pages_video_change_mb,230.0
+anon_pages_after_difference_mb,15.0

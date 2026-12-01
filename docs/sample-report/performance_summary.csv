@@ -1,0 +1,6 @@
+phase,sample_count,average_ram_mb,minimum_ram_mb,maximum_ram_mb,ram_std_mb,average_available_mb,average_load_1m,maximum_load_1m
+idle,16,611.89,578.56,627.12,11.02,1279.47,1.21,1.55
+home_screen,12,706.75,676.49,724.12,12.92,1184.25,2.43,3.1
+browser,12,861.16,845.02,880.95,12.67,1029.52,3.12,3.71
+video_playback,36,1010.01,984.01,1036.89,13.07,880.71,4.65,5.29
+after_video,12,722.83,706.1,741.64,10.74,1168.63,2.18,2.8

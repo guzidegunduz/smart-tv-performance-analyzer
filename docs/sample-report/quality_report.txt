@@ -1,0 +1,12 @@
+Toplam test kalitesi: 100.00/100
+Kalite sınıfı: A — Yüksek kaliteli test
+Gerekli test aşamalarının tamamı bulunuyor.
+idle: 16 ölçüm (hedef en az 12)
+home_screen: 12 ölçüm (hedef en az 12)
+browser: 12 ölçüm (hedef en az 12)
+video_playback: 36 ölçüm (hedef en az 30)
+after_video: 12 ölçüm (hedef en az 12)
+Bozuk sayısal ölçüm satırı: 0
+Geçersiz zaman damgası: 0
+3–7 saniye aralığında kalan ölçüm geçişleri: %100.00
+Tamamen yinelenen ölçüm satırı: 0

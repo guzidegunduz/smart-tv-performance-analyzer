@@ -1,0 +1,6 @@
+process_name,home_screen,video_playback,after_video,video_change_mb,recovered_after_video_mb,remaining_after_video_mb
+media_server,44.54,139.93,50.69,95.39,89.24,6.15
+app_worker,39.65,60.74,37.47,21.08,23.27,-2.19
+ui_shell,180.65,195.37,184.44,14.73,10.93,3.79
+web_engine,90.63,95.79,88.28,5.16,7.51,-2.35
+httpd,1.38,1.84,3.08,0.46,-1.24,1.7

@@ -1,0 +1,7 @@
+Video sırasında kullanılabilir bellek düşüşü: 280.00 MB
+Video kapatıldıktan sonra geri kazanılan bellek: 260.00 MB
+Video sonrası başlangıç seviyesine göre fark: -20.00 MB
+Bellek geri kazanım oranı: 92.86%
+Video sırasında AnonPages değişimi: +230.00 MB
+Sonuç: Kullanılabilir bellek tolerans aralığında video öncesi seviyesine dönmüştür.
+Kullanılabilir bellek düşüşünün AnonPages ile açıklanabilen yaklaşık oranı: 82.14%

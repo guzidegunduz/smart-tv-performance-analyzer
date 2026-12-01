@@ -1,0 +1,7 @@
+Video sırasında en fazla RAM artışı gösteren prosesler:
+media_server: +95.39 MB
+app_worker: +21.08 MB
+ui_shell: +14.73 MB
+web_engine: +5.16 MB
+httpd: +0.46 MB
+Ölçülen proseslerin toplam video RAM değişimi: +136.82 MB

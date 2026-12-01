@@ -1,0 +1,4 @@
+phase,mem_free_kb,mem_available_kb,cached_kb,unevictable_kb,swap_free_kb,anon_pages_kb,mapped_kb,shmem_kb,slab_kb,sreclaimable_kb,sunreclaim_kb,vmalloc_used_kb
+home_screen,532480,1208320,522240,12288,0,419840,163840,24576,71680,32768,38912,18432
+video_playback,256000,921600,537600,12288,0,655360,209920,61440,86016,36864,49152,31744
+after_video,512000,1187840,527360,12288,0,435200,165888,26624,73728,33792,39936,19456
